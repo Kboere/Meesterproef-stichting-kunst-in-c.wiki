@@ -150,42 +150,35 @@ De opdrachtgever wil graag een website met een huisstijl die bij stichting Kunst
 Front-end
 
 
-Front-end:
+## Front-end:
 Voor de front-end is HTML, CSS en JS gebruikt. De styling van de website wordt verzorgd door vanilla CSS, dit betekent dat we geen gebruik maken van frameworks maar dat alle styling handmatig is geïmplementeerd.
 
 Voor de interactieve functionaliteiten en dynamische elementen op de website is vanilla JavaScript toegepast. Dit stelt ons in staat om op maat gemaakte scripts te schrijven die specifiek zijn afgestemd op de behoeften van de website, zonder afhankelijk te zijn van externe libraries of frameworks.
 
-Voordelen van deze front-end
+### Voordelen van deze front-end
+* Flexibiliteit en controle: Het gebruik van vanilla, HTML, CSS, en JavaScript geeft volledige controle over de code. Dit stelt ontwikkelaars in staat om exact te creëren wat nodig is zonder afhankelijk te zijn van frameworks.
+* Performance: Websites gemaakt met vanille, HTML, CSS, en JavaScript zijn vaak sneller en lichter omdat ze geen extra belasting hebben van frameworks.
 
-Flexibiliteit en controle: Het gebruik van vanilla, HTML, CSS, en JavaScript geeft volledige controle over de code. Dit stelt ontwikkelaars in staat om exact te creëren wat nodig is zonder afhankelijk te zijn van frameworks.
-Performance: Websites gemaakt met vanille, HTML, CSS, en JavaScript zijn vaak sneller en lichter omdat ze geen extra belasting hebben van frameworks.
+## Back-end:
+Voor de back-end hebben wij voor Wordpress gekozen als ons Content Management Systeem (CMS). De redenen waarom wij voor wordpress gekozen hebben zijn als volgt:
 
-
-
-
-Back-end:
-
-
-Voor de back-end hebben wij voor wordpress gekozen als ons Content Management Systeem (CMS). De redenen waarom wij voor wordpress gekozen hebben zijn als volgt:
-
-Gebruiksvriendelijkheid
+### Gebruiksvriendelijkheid
 Wordpress staat bekend om de gebruiksvriendelijke interface. Dit houdt in dat zowel wij als ontwikkelaars maar ook de klant/opdrachtgever gemakkelijk kunnen werken met dit systeem. Hierdoor is het beheer van de website een stuk gemakkelijker en is minder technische kennis vereist.
 
-Flexibiliteit en uitbreidingsmogelijkheden
+### Flexibiliteit en uitbreidingsmogelijkheden
 Wordpress geeft de mogelijkheid om veel verschillende plugins te gebruiken. Hierdoor is het een stuk makkelijker om aan de specifieke behoeftes van de gebruiker te voldoen. Zo maken wij veel gebruik van de plugin ACF en Yoast SEO. Hiermee kunnen wij snel beheerbare velden creëren die op pagina’s te zien zijn.
 
 
-Redenen waarom wij voor PHP hebben gekozen:
+## Redenen waarom wij voor PHP hebben gekozen:
 
-Compatibiliteit met WordPress
+### Compatibiliteit met WordPress
 Wordpress is gebouwd met PHP, aangezien wij hier kennis van hebben kunnen wij als ontwikkelaars zorgen voor een naadloze integratie.
 
-Bekendheid
+### Bekendheid
 PHP is een van de meeste gebruikte programmeertalen wat ervoor zorgt dat er veel mensen zijn die hun kennis hebben gedeeld op het internet. Mochten wij als ontwikkelaars ergens niet uit kunnen komen, is de kans vrij groot dat het internet een oplossing biedt voor het probleem.
 
 
-Ons werkproces in code
-
+## Ons werkproces in code
 In het beginstadium van het project hebben wij gekozen om lokaal te gaan coderen. Dit was namelijk omdat de hosting nog niet geregeld was. Dit betekende dat we nog geen WordPress konden opzetten. Lokaal coderen bracht ons wel een aantal handige voordelen die het werkproces verbeterde. In onze lokale omgeving maakte we gebruik van NodeJS, EJS en express.
 
 Een van de voordelen van lokaal te werk gaan is de mogelijkheid om met meerdere mensen tegelijkertijd in dezelfde bestanden te werken zonder elkaar in de weg te lopen. Dit helpt ons met het werkproces. In tegenstelling tot WordPress, waar je moet wachten tot iemand klaar is met een bestand voordat je verder kunt werken. Dit versnelt niet de ontwikkeling maar helpt ook de samenwerking en communicatie binnen het team.
@@ -198,26 +191,33 @@ Omdat onze opdrachtgever een omgeving wilde hebben waar zij makkelijk de content
 
 Een goed voorbeeld van hoe we een ontwerp moesten omzetten naar PHP is “De kaart” pagina. Hierbij wordt er een Leaflet map ingeladen en moet de klant coördinaten kunnen invullen zodat het ook beheerbaar is voor de opdrachtgever.
 
-Gehanteerde Code principes
+## Gehanteerde Code principes
 Als team hebben wij in het begin een aantal code principes afgesproken, dit hebben wij gedaan zodat we midden in het project geen verwarring krijgen en dat code op elkaar lijkt zo ver dat mogelijk is. Onderstaande principes hebben we voor ons uitgelegd in duidelijke termen:
 
-CamelCase
+### CamelCase
 Bij het schrijven van JavaScript vinden wij het belangrijk om met CamelCase te werken omdat dit een best practice is en wij dit in de opleiding vanaf het begin af aan geleerd hebben. CamelCase wordt veelal gebruikt omdat het makkelijk te onthouden is (speciale karakters kunnen nog weleens vergist worden) en makkelijk leesbaar tegelijkertijd.
-Semantische HTML
+
+### Semantische HTML
 Sinds dat er veel meer rekening gehouden wordt met de toegankelijkheid van een website, en de WCAG ook allerlei regeltjes heeft, vinden wij het semantisch schrijven van code punt 1 om de website toegankelijk te maken.
-CSS met een - (streep)
+
+### CSS met een - (streep)
 Om CSS en JS uit elkaar te halen en ook duidelijkere en leesbaarder code te schrijven is het in het algemeen goed om een “ - “ te gebruiken wanneer je 2 woorden als 1 CSS class wilt hebben. Een voorbeeld hiervan is (pageheader-main).
-DRY method
+
+### DRY method
 De Do not Repeat Yourself methode is een goede methode om de complexiteit van een website zo minimalistisch mogelijk te houden. Denk bijvoorbeeld aan 2 secties die dezelfde CSS kunnen gebruiken. En door een CSS class extra toe te voegen die net dat extra beetje CSS nodig heeft voor een nieuwe sectie zorg je ervoor dat componenten overal hergebruikt kunnen worden die net iets anders zijn zonder 200 extra regels CSS te hebben.
-Comments bij code
+
+### Comments bij code
 Complex code is voor iemand die het NIET zelf heeft geschreven moeilijk te gebruiken. Daarom zijn comments bij JavaScript of in sommige gevallen bij CSS nuttig om te vertellen wat er gebeurt aan een ander.
-Nesting
+
+### Nesting
 Een redelijk nieuw methode van CSS schrijven is het nesten van code zoals we dat kennen van SCSS. dit zorgt voor een duidelijke hiërarchie in de code en is dus fijner leesbaar. Helaas wordt nesting sinds kort ondersteunt en dus zullen browsers die op ouder versie lopen niet of slecht werken. Dit hebben wij later ook ondervonden.
-Code reviews
+
+### Code reviews
 Elkaar controleren is een belangrijk principe om zo dubbele dingen te vermijden of "slechte" code te herschrijven. Bij elk component dat af was en wij gingen samenvoegen, keek er iemand mee of alles goed was.
 Voorbeelden van gehanteerde code principes
 
 In dit voorbeeld hebben we semantische html elementen en CSS classes met een - geschreven. Hiernaast is ook te zien dat we nesting gebruiken.
+```html
 <section class="annual-data">
    <section class="annual-item">
        <div class="annual-text-container">
@@ -233,8 +233,10 @@ In dit voorbeeld hebben we semantische html elementen en CSS classes met een - g
    </section>
 <!--- meer secties hieronder —>
  </section>
+```
 
 Op de website hanteren wij twee verschillende vormen van een pageheader. In dit voorbeeld hebben we ervoor gezorgd dat we geen dubbele code schrijven door de .section-pageheader een extra class mee te geven. Hierdoor kunnen wij 2 varianten van een pageheader maken met minimaal geschreven code.
+```css
 .section-pageheader {
    height: 100dvh;
    display: flex;
@@ -245,8 +247,10 @@ Op de website hanteren wij twee verschillende vormen van een pageheader. In dit 
 .section-pageheader.normal {
    height: inherit;
 }
+```
 
 Hier zie je dat we gebruikmaken van CamelCase. JavaScript in CamelCase schrijven zorgt ervoor dat het voor een ontwikkelaar duidelijk leesbaar en overzichtelijk is en dat ze code snel kunnen begrijpen en zien wat de variabele of functie doet. 
+```js
 const scrollHeader = document.querySelector("header");
 const nav = document.querySelector("nav");
 const menu = document.getElementById("mobile-Menu");
@@ -258,32 +262,36 @@ const darkmodeLampLine = document.querySelector("#Group_6 #Path_79");
 const inputDMLamp = document.getElementById("darkmode");
 const lampMain = document.getElementById("lamp");
 const labelLamp = document.querySelector("label.darkmode");
+```
 
-
-Code conclusie
+## Code conclusie
 Bij het ontwikkelen van de website voor stichting Kunst in C hebben we gekozen voor een combinatie van een front-end met vanilla HTML, CSS, en JavaScript en een back-end met WordPress en PHP. Door in de front-end alleen gebruik te maken van vanilla code (HTML, CSS en JS) i.p.v. frameworks hebben we veel controle over de manier waarop we code implementeren. Hierdoor bevat de website geen overbodige code, waardoor de laadtijd snel blijft. Zo kan wordpress ervoor zorgen dat de website een gebruiksvriendelijke en aanpasbare back-end heeft die makkelijk te gebruiken is, zelfs voor mensen die weinig technische kennis hebben.
 Als we dan kijken naar de code principes, is het hanteren hiervan een hoge prioriteit. Zo zorgen we ervoor dat wanneer andere developers met de website aan de gang gaan, er probleemloos aan de code kan worden gewerkt. Als wij ons consistent aan de principes houden, creëren we een website die technisch goed in elkaar zit en makkelijk te beheren valt voor de opdrachtgever en toekomstige ontwikkelaars.
-7. Conclusie
-Samenvatting van Belangrijke Ontwerpbeslissingen:
+
+
+***
+
+
+# Conclusie Project
+### Samenvatting van Belangrijke Ontwerpbeslissingen:
 Dankzij een gebruiksvriendelijke interface met eenvoudige designpatterns, kunnen gebruikers prettig door de site navigeren. De navigatie staat duidelijk bovenaan, de inhoud in het midden, en de footer onderaan, wat zorgt voor een overzichtelijke indeling. Door een  bijpassend visueel ontwerp en technische fundamenten te combineren, hebben wij een website gecreëerd waarbij het ontwerp goed aansluit bij stichting Kunst in C en functioneel goed werkt. Het kleurenschema en de typografie zijn zorgvuldig gekozen om Stichting Kunst in C te weerspiegelen, terwijl het responsive ontwerp ervoor zorgt dat gebruikers een consistente ervaring hebben op alle apparaten. 
+
 Door onze focus op toegankelijkheid te leggen d.m.v. alt teksten bij afbeeldingen, Aria-labels voor interactieve elementen en een donkere modus toe te voegen, hebben we de bruikbaarheid van de website vergroot voor een breder publiek. De keuze voor PHP en WordPress biedt flexibiliteit voor toekomstige content aanpassingen, wat cruciaal is voor het onderhouden van een levendig platform voor kunst in Castricum. Hierbij hebben wij rekening gehouden met toekomstige ontwikkelaars, d.m.v. onze eerder genoemde code principes.
 
-
-
-
-
-Waarom voldoet de website aan de eisen van opdrachtgever/gebruiker:
+## Waarom voldoet de website aan de eisen van opdrachtgever/gebruiker:
 De website van Stichting Kunst in C voldoet aan de eisen en wensen van de opdrachtgever en de gebruikers om meerdere redenen:
 
-Informatieverstrekking en betrokkenheid: De website biedt een plek waar bewoners en bezoekers van de gemeente Castricum alle kunstuitingen kunnen ontdekken. Dit kunnen permanente en tijdelijke kunstuitingen zijn. Dit helpt bij het informeren en betrekken van de gemeenschap bij de kunstuitingen, zoals gewenst door Stichting Kunst in C.
+### Informatieverstrekking en betrokkenheid: 
+De website biedt een plek waar bewoners en bezoekers van de gemeente Castricum alle kunstuitingen kunnen ontdekken. Dit kunnen permanente en tijdelijke kunstuitingen zijn. Dit helpt bij het informeren en betrekken van de gemeenschap bij de kunstuitingen, zoals gewenst door Stichting Kunst in C.
 
-Gebruiksvriendelijkheid: De site is ontworpen met een makkelijk te gebruiken user interface d.m.v. een gefixeerde navigatie, consistente lay-out en responsive design.
+### Gebruiksvriendelijkheid: 
+De site is ontworpen met een makkelijk te gebruiken user interface d.m.v. een gefixeerde navigatie, consistente lay-out en responsive design.
 
-Visuele aantrekkelijkheid: Het visuele ontwerp, het kleurenschema en de typografie, is zorgvuldig gekozen om de uitstraling van Stichting Kunst in C weer te geven. Dit zorgt voor herkenbaarheid, een professionele uitstraling, het verbetert de gebruiksvriendelijkheid en het zorgt ervoor dat de boodschap die Stichting Kunst in C wilt overbrengen beter naar voren komt. 
+### Visuele aantrekkelijkheid: 
+Het visuele ontwerp, het kleurenschema en de typografie, is zorgvuldig gekozen om de uitstraling van Stichting Kunst in C weer te geven. Dit zorgt voor herkenbaarheid, een professionele uitstraling, het verbetert de gebruiksvriendelijkheid en het zorgt ervoor dat de boodschap die Stichting Kunst in C wilt overbrengen beter naar voren komt. 
 
-Technische implementatie: Door de integratie van WordPress als CMS (Content Management System) is de website eenvoudig te beheren, zelfs door niet-technisch ingestelde beheerders. Dit sluit aan bij de wens van Stichting Kunst in C om de website makkelijk te kunnen onderhouden en toekomstbestendig te maken.
+### Technische implementatie: 
+Door de integratie van WordPress als CMS (Content Management System) is de website eenvoudig te beheren, zelfs door niet-technisch ingestelde beheerders. Dit sluit aan bij de wens van Stichting Kunst in C om de website makkelijk te kunnen onderhouden en toekomstbestendig te maken.
 
-Toegankelijkheid: Er is aandacht besteed aan toegankelijkheid, zoals genoeg kleurcontrast, Alt teksten voor afbeeldingen en Aria-labels voor elementen. Hierdoor kunnen gebruikers met verschillende soorten beperkingen de website probleemloos gebruiken.
-
-
-
+### Toegankelijkheid: 
+Er is aandacht besteed aan toegankelijkheid, zoals genoeg kleurcontrast, Alt teksten voor afbeeldingen en Aria-labels voor elementen. Hierdoor kunnen gebruikers met verschillende soorten beperkingen de website probleemloos gebruiken.
